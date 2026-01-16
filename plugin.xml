@@ -1,0 +1,8 @@
+<library path="lib/libopt_carrot_planner">
+  <class name="opt_carrot_planner/OptCarrotPlanner" type="opt_carrot_planner::OptCarrotPlanner" base_class_type="nav_core::BaseGlobalPlanner">
+    <description>
+      A global planner that goes straight to the goal but follows obstacle contours when blocked, 
+      then returns to the straight-line path.
+    </description>
+  </class>
+</library>
